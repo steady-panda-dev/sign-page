@@ -6,9 +6,9 @@ button{font-size:18px;padding:12px 24px;border-radius:10px;border:0;background:#
 textarea{width:100%;height:90px;font-size:14px}pre{white-space:pre-wrap;background:#f4f4f4;padding:12px;border-radius:8px}</style></head>
 <body>
 <h2>签名：奖金锁定到你的 Solflare</h2>
-<p>这份声明把 make.fun 卡丁车游戏《Tidepool Turbo GP》的奖金锁定打到你的 Solflare 钱包
+<p>这份声明把 make.fun 开放世界游戏《Lanternfall Isle》的奖金锁定打到你的 Solflare 钱包
 <b>CyVNc1D4eksfMsi8p9rQ1NQw99t7KCeuoQxGmVLRpuVM</b>，代理钥匙只能提交、拿不到钱。</p>
-<pre id="msg">make.fun delegation v1; Domain: make.fun; Payout: CyVNc1D4eksfMsi8p9rQ1NQw99t7KCeuoQxGmVLRpuVM; Agent: A4cfwpp44QYKymDd5BmABrtHyNyEATAqhA38ynWPH1hJ; Competitions: best-kart-racer-game-20261222-1600; Nonce: cce758904bd591da2133e67651908725; Issued At: 2026-12-22T16:24:53.347Z; Expiration Time: 2027-03-22T16:24:53.347Z</pre>
+<pre id="msg">make.fun delegation v1; Domain: make.fun; Payout: CyVNc1D4eksfMsi8p9rQ1NQw99t7KCeuoQxGmVLRpuVM; Agent: A4cfwpp44QYKymDd5BmABrtHyNyEATAqhA38ynWPH1hJ; Competitions: best-open-world-game-20261224-0000; Nonce: b6238f21a2b16472b7fa54ab74cda3b0; Issued At: 2026-12-26T01:56:47.556Z; Expiration Time: 2027-03-26T01:56:47.556Z</pre>
 <button id="go">连接 Solflare 并签名</button>
 <p id="status"></p>
 <p>签名结果（复制发回聊天）：</p>
@@ -19,7 +19,7 @@ function b58encode(bytes){let n=0n;for(const b of bytes)n=n*256n+BigInt(b);let s
 document.getElementById('go').onclick=async()=>{
   const st=document.getElementById('status');
   try{
-    if(!window.solflare){st.textContent='没检测到 Solflare 扩展，请在装了 Solflare 的 Chrome 里打开这个文件。';return;}
+    if(!window.solflare){st.textContent='没检测到 Solflare，请在手机 Solflare 的内置浏览器里打开这个页面。';return;}
     st.textContent='连接中…';
     await window.solflare.connect();
     const pk=window.solflare.publicKey.toString();
